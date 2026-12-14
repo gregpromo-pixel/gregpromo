@@ -24,17 +24,40 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+<!-- kx-editorial-v2 -->
 <style>
-.koneksyon-article .cms-detail-head h1{font-size:clamp(36px,6vw,72px);line-height:1.05;overflow-wrap:anywhere}
-.koneksyon-article .cms-detail-cover{display:block;max-height:420px;object-fit:contain;background:#fff;border:1px solid var(--line)}
-.koneksyon-article .cms-detail-body h2{font-size:clamp(26px,4vw,42px);line-height:1.15;margin:1.4em 0 .5em}
-.koneksyon-article .cms-article-gallery{align-items:start}
-.koneksyon-article .cms-article-gallery img{display:block;aspect-ratio:auto;height:auto;object-fit:contain}
-.koneksyon-article .article-disclosure{font-size:14px;color:var(--muted);border-top:1px solid var(--line);padding-top:18px;margin-top:30px}
-.koneksyon-article .cms-detail-body a{text-decoration:underline}
+body.kx-editorial-page{background:#fff!important;background-image:none!important;color:#161616}
+body.kx-editorial-page::before,body.kx-editorial-page::after{display:none!important}
+.kx-editorial{background:#fff;color:#161616;padding:50px 24px 76px;position:relative}
+.kx-story{max-width:880px;margin:0 auto;display:block}
+.kx-story *{box-sizing:border-box}
+.kx-story .kx-back{display:inline-flex;align-items:center;gap:7px;font:500 13px/1.5 Inter,Arial,sans-serif;color:#525252;text-decoration:none;letter-spacing:0;margin:0 0 34px}
+.kx-story .kx-back:before{content:'\2190';font-size:16px}
+.kx-story .kx-back:hover{text-decoration:underline}
+.kx-story .kx-heading{max-width:760px;margin:0 auto 26px;text-align:left}
+.kx-story .kx-meta{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 18px;font:500 12px/1.45 Inter,Arial,sans-serif;color:#666;letter-spacing:.025em}
+.kx-story .kx-kicker{font-weight:700;color:#a7202b;text-transform:uppercase;letter-spacing:.09em}
+.kx-story .kx-meta i{display:block;width:3px;height:3px;background:#a2a2a2;border-radius:50%}
+.kx-story h1{font:700 clamp(33px,4.5vw,49px)/1.12 Georgia,'Times New Roman',serif!important;letter-spacing:-.035em!important;color:#151515!important;margin:0 0 18px!important;text-wrap:balance}
+.kx-story .kx-deck{font:400 clamp(17px,2vw,20px)/1.55 Inter,Arial,sans-serif;color:#525252;margin:0 0 24px;max-width:700px;letter-spacing:0}
+.kx-story .kx-credit{display:flex;align-items:center;gap:14px;padding:14px 0;border-block:1px solid #e5e5e5;margin:0}
+.kx-story .kx-logo-wrap{width:110px;height:52px;flex:none;overflow:hidden;background:#fff;display:flex;align-items:center;justify-content:center}
+.kx-story .kx-logo{display:block;width:110px;height:110px;max-width:none;object-fit:contain;flex:none;margin:0;border:0;border-radius:0}
+.kx-story .kx-author{font:600 12px/1.5 Inter,Arial,sans-serif;color:#454545;margin:0;text-transform:none;letter-spacing:0}
+.kx-story .kx-copy{width:100%;max-width:680px;margin:0 auto;text-align:left;font:400 19px/1.75 Georgia,'Times New Roman',serif;color:#262626}
+.kx-story .kx-copy p{font:inherit;color:inherit;margin:0 0 21px;letter-spacing:0;max-width:none}
+.kx-story .kx-copy h2{font:700 27px/1.3 Georgia,'Times New Roman',serif!important;color:#151515!important;letter-spacing:-.02em!important;margin:33px 0 12px!important}
+.kx-story .kx-copy a{color:#161616;text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.kx-story .kx-photos{max-width:680px;margin:28px auto 30px;display:grid;grid-template-columns:4fr 3fr;gap:12px;align-items:start}
+.kx-story .kx-photos figure{min-width:0;margin:0;padding:0;background:transparent;border:0;box-shadow:none;border-radius:0}
+.kx-story .kx-photos img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain;border-radius:0;box-shadow:none}
+.kx-story .kx-photos figcaption{font:400 11px/1.5 Inter,Arial,sans-serif;color:#666;padding:8px 0 0;text-align:left}
+.kx-story .kx-disclosure{max-width:680px;margin:30px auto 0;padding:18px 0 0;border-top:1px solid #e0e0e0;font:400 12px/1.65 Inter,Arial,sans-serif;color:#666;text-align:left}
+body.kx-editorial-page .site-footer .footer-cta{display:none}
+@media(max-width:600px){.kx-editorial{padding:30px 20px 54px}.kx-story .kx-back{margin-bottom:25px}.kx-story h1{font-size:34px!important;line-height:1.14!important}.kx-story .kx-deck{font-size:17px}.kx-story .kx-copy{font-size:18px;line-height:1.7}.kx-story .kx-copy h2{font-size:24px!important}.kx-story .kx-photos{gap:8px;margin:23px auto 26px}.kx-story .kx-photos figcaption{font-size:10px}.kx-story .kx-meta{gap:8px;font-size:11px}}
 </style>
 </head>
-<body class="article-detail-page">
+<body class="article-detail-page kx-editorial-page">
 <header class="site-header">
   <div class="shell nav">
     <a class="brand" href="index.html" aria-label="Greg Promo Media">
@@ -74,32 +97,28 @@
   </div>
 </header>
 
-<main><section class="section"><article class="wide cms-detail koneksyon-article">
-<a class="read-link-dark" href="articles.html"><span data-fr="Retour aux articles" data-en="Back to articles">Retour aux articles</span></a>
-<header class="cms-detail-head">
-<span class="tag" data-fr="Contenu promotionnel" data-en="Promotional content">Contenu promotionnel</span>
-<time class="cms-date" datetime="2026-12-14" data-fr="14 décembre 2026" data-en="December 14, 2026">14 décembre 2026</time>
+<main class="kx-editorial"><article class="kx-story">
+<header class="kx-heading">
+<a class="kx-back" href="articles.html"><span data-fr="Retour aux articles" data-en="Back to articles">Retour aux articles</span></a>
+<div class="kx-meta"><span class="kx-kicker" data-fr="Contenu promotionnel" data-en="Promotional content">Contenu promotionnel</span><i aria-hidden="true"></i><time class="kx-date" datetime="2026-12-14" data-fr="14 décembre 2026" data-en="December 14, 2026">14 décembre 2026</time></div>
 <h1 data-fr="Koneksyon : deux entrepreneurs haïtiens réinventent les connexions humaines" data-en="Koneksyon: Two Haitian entrepreneurs reimagine human connection">Koneksyon : deux entrepreneurs haïtiens réinventent les connexions humaines</h1>
-<p class="lead" data-fr="Une plateforme numérique d’inspiration caribéenne dédiée aux rencontres, aux amitiés et aux opportunités professionnelles." data-en="A Caribbean-inspired digital platform for dating, friendships and professional opportunities.">Une plateforme numérique d’inspiration caribéenne dédiée aux rencontres, aux amitiés et aux opportunités professionnelles.</p>
-<p class="cms-author" data-fr="Contenu fourni par Koneksyon" data-en="Content supplied by Koneksyon">Contenu fourni par Koneksyon</p>
+<p class="kx-deck" data-fr="Une plateforme numérique d’inspiration caribéenne dédiée aux rencontres, aux amitiés et aux opportunités professionnelles." data-en="A Caribbean-inspired digital platform for dating, friendships and professional opportunities.">Une plateforme numérique d’inspiration caribéenne dédiée aux rencontres, aux amitiés et aux opportunités professionnelles.</p>
+<div class="kx-credit"><div class="kx-logo-wrap"><img class="kx-logo" src="assets/koneksyon-logo.webp" alt="Koneksyon" width="1254" height="1254"></div><p class="kx-author" data-fr="Contenu fourni par Koneksyon" data-en="Content supplied by Koneksyon">Contenu fourni par Koneksyon</p></div>
 </header>
-<img class="cms-detail-cover" src="assets/koneksyon-logo.webp" alt="Koneksyon" width="1254" height="1254">
-<div class="cms-detail-body">
-<p data-fr="Fondée par Valery Marius et Eder Thermozier, Koneksyon est une plateforme numérique qui propose une nouvelle manière de créer des liens. Lancée en août 2026 sur Android puis en septembre sur iOS, elle puise son inspiration dans la culture haïtienne et caribéenne tout en s’adressant à un public international." data-en="Founded by Valery Marius and Eder Thermozier, Koneksyon is a digital platform offering a new way to build connections. Launched on Android in August 2026 and on iOS in September, it draws inspiration from Haitian and Caribbean culture while welcoming an international audience.">Fondée par Valery Marius et Eder Thermozier, Koneksyon est une plateforme numérique qui propose une nouvelle manière de créer des liens. Lancée en août 2026 sur Android puis en septembre sur iOS, elle puise son inspiration dans la culture haïtienne et caribéenne tout en s’adressant à un public international.</p>
-<h2 data-fr="Bien plus qu’une application de rencontres" data-en="More than a dating app">Bien plus qu’une application de rencontres</h2>
+<div class="kx-copy"><p data-fr="Fondée par Valery Marius et Eder Thermozier, Koneksyon est une plateforme numérique qui propose une nouvelle manière de créer des liens. Lancée en août 2026 sur Android puis en septembre sur iOS, elle puise son inspiration dans la culture haïtienne et caribéenne tout en s’adressant à un public international." data-en="Founded by Valery Marius and Eder Thermozier, Koneksyon is a digital platform offering a new way to build connections. Launched on Android in August 2026 and on iOS in September, it draws inspiration from Haitian and Caribbean culture while welcoming an international audience.">Fondée par Valery Marius et Eder Thermozier, Koneksyon est une plateforme numérique qui propose une nouvelle manière de créer des liens. Lancée en août 2026 sur Android puis en septembre sur iOS, elle puise son inspiration dans la culture haïtienne et caribéenne tout en s’adressant à un public international.</p></div>
+<div class="kx-photos">
+<figure><img src="assets/koneksyon-jovanie.webp" alt="Jovanie — Koneksyon" width="1086" height="1448" loading="lazy"><figcaption data-fr="Jovanie — campagne Koneksyon" data-en="Jovanie — Koneksyon campaign">Jovanie — campagne Koneksyon</figcaption></figure>
+<figure><img src="assets/koneksyon-samentha.webp" alt="Samentha — Koneksyon" width="900" height="1600" loading="lazy"><figcaption data-fr="Samentha — campagne Koneksyon" data-en="Samentha — Koneksyon campaign">Samentha — campagne Koneksyon</figcaption></figure>
+</div>
+<div class="kx-copy"><h2 data-fr="Bien plus qu’une application de rencontres" data-en="More than a dating app">Bien plus qu’une application de rencontres</h2>
 <p data-fr="Au-delà des relations amoureuses, Koneksyon permet de développer des amitiés, de découvrir des événements et de rejoindre des communautés partageant des centres d’intérêt. Son volet B-Konekt vise à favoriser les échanges professionnels. K-Letters, Circles et Pop &amp; Konekt proposent différentes formes d’interaction." data-en="Beyond romantic relationships, Koneksyon enables users to develop friendships, discover events and join communities based on shared interests. B-Konekt aims to facilitate professional networking. K-Letters, Circles and Pop &amp; Konekt offer different ways to interact.">Au-delà des relations amoureuses, Koneksyon permet de développer des amitiés, de découvrir des événements et de rejoindre des communautés partageant des centres d’intérêt. Son volet B-Konekt vise à favoriser les échanges professionnels. K-Letters, Circles et Pop &amp; Konekt proposent différentes formes d’interaction.</p>
 <h2 data-fr="Une innovation haïtienne à vocation internationale" data-en="Haitian innovation with a global vision">Une innovation haïtienne à vocation internationale</h2>
 <p data-fr="Disponible en français, en anglais, en créole haïtien et en espagnol, Koneksyon souhaite faciliter les échanges entre différentes cultures. La plateforme met l’accent sur l’authenticité des profils, la modération et la sécurité des utilisateurs. Ses campagnes valorisent la diversité et la personnalité de sa communauté." data-en="Available in French, English, Haitian Creole and Spanish, Koneksyon aims to facilitate cross-cultural exchanges. The platform emphasizes profile authenticity, moderation and user safety. Its campaigns celebrate the diversity and individuality of its community.">Disponible en français, en anglais, en créole haïtien et en espagnol, Koneksyon souhaite faciliter les échanges entre différentes cultures. La plateforme met l’accent sur l’authenticité des profils, la modération et la sécurité des utilisateurs. Ses campagnes valorisent la diversité et la personnalité de sa communauté.</p>
 <p data-fr="Cette initiative illustre l’ambition de l’entrepreneuriat technologique haïtien de développer des solutions numériques destinées au marché international. Koneksyon est disponible sur l’App Store et Google Play." data-en="The initiative illustrates the ambition of Haitian technology entrepreneurs to develop digital solutions for international audiences. Koneksyon is available on the App Store and Google Play.">Cette initiative illustre l’ambition de l’entrepreneuriat technologique haïtien de développer des solutions numériques destinées au marché international. Koneksyon est disponible sur l’App Store et Google Play.</p>
 <p><a href="https://koneksyondatingapp.com/"><span data-fr="Site officiel de Koneksyon" data-en="Koneksyon official website">Site officiel de Koneksyon</span></a></p>
-<p>Instagram / TikTok : @koneksyondatingapp</p>
-</div>
-<div class="cms-article-gallery">
-<figure><img src="assets/koneksyon-jovanie.webp" alt="Jovanie — Koneksyon" width="1086" height="1448" loading="lazy"><figcaption data-fr="Jovanie — campagne Koneksyon" data-en="Jovanie — Koneksyon campaign">Jovanie — campagne Koneksyon</figcaption></figure>
-<figure><img src="assets/koneksyon-samentha.webp" alt="Samentha — Koneksyon" width="900" height="1600" loading="lazy"><figcaption data-fr="Samentha — campagne Koneksyon" data-en="Samentha — Koneksyon campaign">Samentha — campagne Koneksyon</figcaption></figure>
-</div>
-<div class="cms-detail-body"><p class="article-disclosure" data-fr="Transparence : cet article promotionnel a été fourni par Koneksyon. Il ne constitue pas une couverture journalistique indépendante." data-en="Disclosure: This promotional article was supplied by Koneksyon. It is not independent editorial coverage.">Transparence : cet article promotionnel a été fourni par Koneksyon. Il ne constitue pas une couverture journalistique indépendante.</p></div>
-</article></section></main><footer class="site-footer">
+<p>Instagram / TikTok : @koneksyondatingapp</p></div>
+<p class="kx-disclosure" data-fr="Transparence : cet article promotionnel a été fourni par Koneksyon. Il ne constitue pas une couverture journalistique indépendante." data-en="Disclosure: This promotional article was supplied by Koneksyon. It is not independent editorial coverage.">Transparence : cet article promotionnel a été fourni par Koneksyon. Il ne constitue pas une couverture journalistique indépendante.</p>
+</article></main><footer class="site-footer">
   <div class="wide footer-shell">
     <div class="footer-cta" data-reveal>
       <div>
